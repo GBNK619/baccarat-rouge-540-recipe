@@ -25,3 +25,7 @@ with ventilation, keep the finished scent cool, dark and upright.
 The program itself is deliberately boring: it writes the fixed recipe text to
 the output directory as UTF-8, validates the length against the gate, and
 reads the file back to confirm it matches before exiting.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 606 characters, within the 1-1000 gate.
